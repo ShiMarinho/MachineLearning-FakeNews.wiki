@@ -22,3 +22,5 @@ To use Twitter's API, we have to create a developer account at https://developer
 :::* API secret key
 :::* Access token
 :::* Access token secret
+
+The API keys and Access tokens will be used in our Python code to connect with the Twitter's APIs
