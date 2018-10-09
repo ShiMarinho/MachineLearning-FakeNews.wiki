@@ -20,10 +20,9 @@ To use Twitter's API, we have to create a developer account at https://developer
     - Once the project (app) was created, on the "Keys and Access Tokens" tab. You are able to see the '''API key, API secret key, Access token and Access token secret'''. These keys and tokens will be used in our Python code to connect with the Twitter's APIs.
 
 # Installing Tweepy
-Tweepy is an excellently supported tool for accessing the Twitter API. It supports Python 2.6, 2.7, 3.3, 3.4, 3.5, and 3.6. There are a couple of different ways to install Tweepy. The easiest way is using pip.
-Using Pip https://www.toptal.com/python/twitter-data-mining-using-python
+Tweepy is an excellently supported tool for accessing the Twitter API. It supports Python 2.6, 2.7, 3.3, 3.4, 3.5, and 3.6. There are a couple of different ways to install Tweepy. https://www.toptal.com/python/twitter-data-mining-using-python
 
-We can install **tweepy** using **pip**
+We can install **tweepy** using **pip** from the command line:
 > pip is a package management system used to install and manage software packages written in Python
 
 ```python
