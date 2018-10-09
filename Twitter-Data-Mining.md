@@ -23,10 +23,10 @@ To use Twitter's API, we have to create a developer account at https://developer
 import tweepy
 
 ## Authenticating
-consumer_key = "EyViljD4yD3e3iNEnRvYnJRe8"
-consumer_secret = "mN8vjKR0oqDCReCr77Xx81BK0epQZ6MiPggPtDzYXDpxDzM5vu"
-access_token = "3065887431-u1mtPeXAOehZKuuhTCswbstoRZdadYghIrBiFHS"
-access_token_secret = "afNNt3hdZZ5MCFOEPC4tuq3dW3NPzU403ABPXHOHKtFFn"
+consumer_key = "0oqDCReCr0oqDCReCr"
+consumer_secret = "0oqDCReCr0oqDCReCr0oqDCReCr0oqDCReCr0oqDCReCr"
+access_token = "0oqDCReCr0oqDCReCr0oqDCReCr0oqDCReCr0oqDCReCr"
+access_token_secret = "0oqDCReCr0oqDCReCr0oqDCReCr0oqDCReCr0oqDCReCr"
 
 
 ## Now it's time to create our API object
