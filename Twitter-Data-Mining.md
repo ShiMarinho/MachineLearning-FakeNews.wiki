@@ -26,7 +26,9 @@ Using Pip https://www.toptal.com/python/twitter-data-mining-using-python
 We can install **tweepy** using **pip**
 > pip is a package management system used to install and manage software packages written in Python
 
-> pip install tweepy
+```python
+pip install tweepy
+```
 
 # The python code that interacts with the Twitter APIs
 This code pulls and printing on console the last 10 publications from my Twitter account:
