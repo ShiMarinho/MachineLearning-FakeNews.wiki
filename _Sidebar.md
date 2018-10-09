@@ -2,4 +2,5 @@
 # [Machine learning](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Machine-learning)
 # [Naive Bayes](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Naive-Bayes)
 # [Decision Trees](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Decision-Trees)
+# [Natural Language Processing](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Natural-Language-Processing)
 # [Sentiment Analysis](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Sentiment-Analysis)
