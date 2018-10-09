@@ -23,7 +23,14 @@ To use Twitter's API, we have to create a developer account at https://developer
 Tweepy is an excellently supported tool for accessing the Twitter API. It supports Python 2.6, 2.7, 3.3, 3.4, 3.5, and 3.6. There are a couple of different ways to install Tweepy. The easiest way is using pip.
 Using Pip https://www.toptal.com/python/twitter-data-mining-using-python
 
-Simply type pip install tweepy into your terminal.
+We can install **tweepy** using **pip**
+> pip is a package management system used to install and manage software packages written in Python
+
+> pip install tweepy
+
+# The python code that interacts with the Twitter APIs
+This code pulls and printing on console the last 10 publications from my Twitter account:
+
 ```python
 import tweepy
 
