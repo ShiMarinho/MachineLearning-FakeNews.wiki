@@ -1,6 +1,6 @@
 # [Twitter data mining](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining)
-  > ### [Why Twitter data?](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#why-twitter-data)
-  > ### [Twitter Developer Account](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#twitter-developer-account)
+> ### [Why Twitter data?](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#why-twitter-data)
+> ### [Twitter Developer Account](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#twitter-developer-account)
 >  ### [Installing Tweepy](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#installing-tweepy)
 >  ### [The python code](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#the-python-code-that-interacts-with-the-twitter-apis)
 
