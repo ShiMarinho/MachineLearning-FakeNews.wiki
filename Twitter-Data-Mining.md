@@ -1,6 +1,6 @@
 ##### Contents
 [Why Twitter data?](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#why-twitter-data)
-[Emphasis](#emphasis)  
+[Emphasis](#headers)  
 ...snip...    
 <a name="headers"/>
 ## Headers
