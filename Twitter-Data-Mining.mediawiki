@@ -18,7 +18,7 @@ To use Twitter's API, we have to create a developer account at https://developer
 # Then I registered a new app in the Twitter developer account:
 ## That is just to fill in the Twitter app creation page with a unique name, and a project description and accept the terms and conditions.
 ## Once the project (app) has been created, click on the "Keys and Access Tokens" tab. You should now be able to see:
-::* API key
-::* API secret key
-::* Access token
-::* Access token secret
+:::* API key
+:::* API secret key
+:::* Access token
+:::* Access token secret
