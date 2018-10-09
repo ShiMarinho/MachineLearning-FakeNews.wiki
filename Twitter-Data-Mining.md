@@ -10,6 +10,6 @@ As you can see, Twitter data can be a large door into the insights of the genera
 # Twitter Developer Account
 «In order to have access to Twitter data programmatically, we need to create an app that interacts with the Twitter API.» https://marcobonzanini.com/2015/03/02/mining-twitter-data-with-python-part-1/
 
-In order to use Twitter’s API, we have to create a developer account on https://developer.twitter.com/
+To use Twitter’s API, we have to create a developer account at https://developer.twitter.com/
 
-`As of July 2018, you must apply for a Twitter developer account and be approved before you may create new apps. Once approved, you will be able to create new apps from developer.twitter.com.`
+> `As of July 2018, you must apply for a Twitter developer account and be approved before you may create new apps. Once approved, you will be able to create new apps from developer.twitter.com.`
