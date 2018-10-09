@@ -19,7 +19,7 @@ To use Twitter's API, we have to create a developer account at https://developer
 ## That is just to fill in the Twitter app creation page with a unique name, and a project description and accept the terms and conditions.
 ## Once the project (app) was created, on the "Keys and Access Tokens" tab. You are able to see the '''API key, API secret key, Access token and Access token secret'''. These keys and tokens will be used in our Python code to connect with the Twitter's APIs.
 
-<syntaxhighlight lang="python">
+```python
 import tweepy
 
 ## Authenticating
@@ -44,4 +44,4 @@ public_tweets = api.home_timeline()
 for tweet in public_tweets:
    # printing the text stored inside the tweet object
    print (tweet.text)
-</syntaxhighlight>
+```
