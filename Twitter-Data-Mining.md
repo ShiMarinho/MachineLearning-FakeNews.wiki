@@ -30,7 +30,7 @@ pip install tweepy
 ```
 
 # The python code that interacts with the Twitter APIs
-This code pulls and printing on console the last 10 publications from my Twitter account:
+This code pulls and prints on console the last 10 publications from my Twitter account:
 
 ```python
 import tweepy
