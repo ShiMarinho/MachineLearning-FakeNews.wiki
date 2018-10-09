@@ -16,7 +16,5 @@ To use Twitter's API, we have to create a developer account at https://developer
 
 1. So applied for a Twitter developer account filling a form in which I had to explain why we want to use Twitter's API and after some days the account was confirmed.
 2. Then I created a new app in the Twitter developer account:
-
- 2.1. That is just to fill in the Twitter app creation page with a unique name, a website name, and a project description and accept the terms and conditions
-
- 2.2. Once your project has been created, click on the "Keys and Access Tokens" tab. You should now be able to see your consumer secret and consumer key.
+** That is just to fill in the Twitter app creation page with a unique name, a website name, and a project description and accept the terms and conditions.
+** Once your project (app) has been created, click on the "Keys and Access Tokens" tab. You should now be able to see your consumer secret and consumer key.
