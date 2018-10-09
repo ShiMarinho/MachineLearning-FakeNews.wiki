@@ -1,5 +1,5 @@
-##### Table of Contents  
-[Headers](#headers)  
+##### Contents
+[Why Twitter data?](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#why-twitter-data)
 [Emphasis](#emphasis)  
 ...snip...    
 <a name="headers"/>
