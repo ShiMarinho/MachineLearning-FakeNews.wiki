@@ -25,7 +25,7 @@ https://developer.twitter.com/en/developer-terms/agreement-and-policy
 https://developer.twitter.com/en/docs/basics/rate-limiting
 
 # Installing Tweepy
-Tweepy is an excellently supported tool for accessing the Twitter API. It supports Python 2.6, 2.7, 3.3, 3.4, 3.5, and 3.6. There are a couple of different ways to install Tweepy. https://www.toptal.com/python/twitter-data-mining-using-python
+« Tweepy is an excellently supported tool for accessing the Twitter API. It supports Python 2.6, 2.7, 3.3, 3.4, 3.5, and 3.6.» https://www.toptal.com/python/twitter-data-mining-using-python
 
 We can install **tweepy** using **pip** from the command line:
 > pip is a package management system used to install and manage software packages written in Python
