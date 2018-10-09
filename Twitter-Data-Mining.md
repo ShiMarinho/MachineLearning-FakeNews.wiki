@@ -1,11 +1,11 @@
 ##### Contents
-[Why Twitter data?](#Why Twitter data)
+[Why Twitter data?](#WhyTwitterdata)
 [Emphasis](#headers)  
 ...snip...  
 <a name="headers"/>
 ## Headers
 
-<a name="Why Twitter data"/>
+<a name="WhyTwitterdata"/>
 # Why Twitter data?
 « Twitter is a gold mine of data. Unlike other social platforms, almost every user’s tweets are completely public and pullable. This is a huge plus if you’re trying to get a large amount of data to run analytics on. Twitter data is also pretty specific. Twitter’s API allows you to do complex queries like pulling every tweet about a certain topic within the last twenty minutes, or pull a certain user’s non-retweeted tweets.
 
