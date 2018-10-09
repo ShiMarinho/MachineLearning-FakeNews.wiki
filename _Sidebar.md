@@ -1,5 +1,8 @@
 # [Twitter data mining](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining)
 > ### [Why Twitter data?](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#why-twitter-data)
+
+***
+
 > ### [Twitter Developer Account](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#twitter-developer-account)
 > ### [Twitter Agreement, Policy and Rate Limiting](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#twitter-agreement-policy-and-rate-limiting)
 > ### [Installing Tweepy](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining#installing-tweepy)
