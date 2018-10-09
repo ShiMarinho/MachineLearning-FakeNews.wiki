@@ -1,2 +1,5 @@
 # [Twitter data mining](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Twitter-Data-Mining)
 # [Machine learning](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Machine-learning)
+# [Naive Bayes](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Naive-Bayes)
+# [Decision Trees](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Decision-Trees)
+# [Sentiment Analysis](https://github.com/ShiMarinho/MachineLearning-FakeNews/wiki/Sentiment-Analysis)
